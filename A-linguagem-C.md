@@ -19,43 +19,80 @@ Se você estiver interessado em programar em C, pode baixar um desses e divirta-
 No nosso programa INFOGAS.C, utilizamos os seguintes códigos:
 
 -include<stdio.h>
+
 -include<stdlib.h>
+
 int main(void)
+
   float t,temp,n,hi,h,hn,mini,min,minn,cmt,gn,g,gc,odo,odon,odoi,i,s,km,cof;
+
   char ab;
+
  *t= temp=tempo;
+
  *n= numero de paradas;
+
  *h= hora de final de viagem;
+
  *hn= hora em que acontece a parada;
+
  *hi= hora de início de viagem;
+
  *mini= minutos de início de viagem;
+
  *min= minutos finais de viagem;
+
  *minn= minutos em que acontece a parada;
+
  *cmt= consumo total de gasolina usada na viagem;
+
  *gn= gasolina abestecida na parada;
+
+
  *g= gasolina inicial da viagem;
+
  *gc= gasolina consumida em um trecho;
+
  *odo= valor do odômetro no final da viagem;
+
  *odon= O valor do odômetro ao chegar em cada parada;
+
  *odoi= O valor do odômetro no início da viagem;
+
  *i= variável intermediária;
+
  *s= espaço;
+
  *km= kilometro;
+
  *cof= consumo medio final;
 
 Usamos algumas funções como o "Printf- imprimir na tela"
+
 e o "Scanf- utilizado para ler um código digitado pelo usuário e atribuí-lo à uma variável."
+
 EX:
+
  printf("Parada %.1f:\n",i+1);
+
  printf("Que horas são?\n");
+
  scanf("%f:%f",&h,&min);
+
  printf("Valor atual do odômetro?\n");
+
  scanf("%f",&odo);
+
  printf("Volume do tanque de combustível?\n");
+
  scanf("%f", &g);
+
  printf("Foram abastecidos quantos litros de gasolina? \n");
+
  scanf("%f", &gc);
+
  t=(min-minn)/60;
+
  esse "\n" é usado para pular uma linha na hora de imprimir na tela.
 
 Se abrires nosso código poderá se aprofundar mais e perceber como usamos as operações.
