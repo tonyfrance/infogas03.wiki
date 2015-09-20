@@ -18,5 +18,5 @@ E-mail: (contato.jonathas.alexandre@gmail.com).
 Acesso no Github: (japds).
 
 
-O Trabalho foi desenvolvido pelo grupo acima citado, sob a orientação do também colaborador, Prof° Dr. Ruben Carlo Benate. O mesmo é responsável pelas disciplinas de Informática para Controle e Automação e Lógica matemática, do primeiro período do curso.  
+O Trabalho foi desenvolvido pelo grupo acima citado, sob a orientação do também colaborador, Prof° Dr. Ruben Carlo Benate. O mesmo é responsável pelas disciplinas de Informática para Controle e Automação e Lógica matemática, Ambas do primeiro período do curso.  
 Os integrantes são do curso de Engenharia de Controle e Automação(2015.2/1°Período) da Universidade de Pernambuco (UPE).
