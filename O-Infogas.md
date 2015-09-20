@@ -20,6 +20,18 @@ O programa funciona interagindo com o usuário elaborando as seguintes perguntas
 
 Com os dados inseridos, através de cálculos simples,(como Diferença de valores finais e iniciais(Variações), multiplicação e divisão de dados usados como, por exemplo, nas transformações de tempo.) o Programa executa-se até o fim, onde mostra o balanço geral dos dados da viagem.
 
+O programa usa os cálculos com as seguintes unidades do S.I:
+
+Distância- Kilometros(km);
+
+Tempo- Hora(h);
+
+Combustível- Litros(l);
+
+Velocidade- Kilometros por hora(km/h);
+
+Consumo- Kilometros por litro(km/l);
+
 Todo esse programa é elaborado em duas linguagens, A linguagem C e a Gportugol. Ou seja, são dois programas, cada um em uma linguagem diferente, porém com a mesma lógica e o mais interessante, o mesmo funcionamento. 
 
 Veja mais sobre as linguagens usadas nas pastas seguintes.
