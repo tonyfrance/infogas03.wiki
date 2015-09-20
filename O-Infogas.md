@@ -6,6 +6,7 @@ O automóvel sai com um valor determinado de combustível no tanque e a cada par
 Na última parada, portanto, O programa gera o resumo da viagem ( Velocidade Média, Duração da viagem, Consumo Médio Final).
 
 O programa funciona interagindo com o usuário elaborando as seguintes perguntas:
+
 -Quantas serão as paradas feitas no trajeto?.   
 
 -Qual horário de saída e em cada parada?.
