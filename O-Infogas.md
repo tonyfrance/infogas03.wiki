@@ -6,11 +6,11 @@ O automóvel sai com um valor determinado de combustível no tanque e a cada par
 Na última parada, portanto, O programa gera o resumo da viagem ( Velocidade Média, Duração da viagem, Consumo Médio Final).
 
 O programa funciona interagindo com o usuário elaborando as seguintes perguntas:
-#Quantas serão as paradas feitas no trajeto?.   
-#Qual horário de saída e em cada parada?.
-#Qual o valor mostrado no Odômetro do carro inicialmente e em cada parada?.
-#Qual o Volume de combustível presente no tanque inicialmente e em cada parada?.
-#Quantos litros foram abastecidos em cada parada?.
+-Quantas serão as paradas feitas no trajeto?.   
+-Qual horário de saída e em cada parada?.
+-Qual o valor mostrado no Odômetro do carro inicialmente e em cada parada?.
+-Qual o Volume de combustível presente no tanque inicialmente e em cada parada?.
+-Quantos litros foram abastecidos em cada parada?.
 Com os dados inseridos, através de cálculos simples,(como Diferença de valores finais e iniciais(Variações), multiplicação e divisão de dados usados como, por exemplo, nas transformações de tempo.) o Programa executa-se até o fim, onde mostra o balanço geral dos dados da viagem.
 
 Todo esse programa é elaborado em duas linguagens, A linguagem C e a Gportugol. Ou seja, são dois programas, cada um em uma linguagem diferente, porém com a mesma lógica e o mais interessante, o mesmo funcionamento. 
