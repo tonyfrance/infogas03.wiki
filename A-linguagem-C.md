@@ -18,9 +18,11 @@ Se você estiver interessado em programar em C, pode baixar um desses e divirta-
 
 No nosso programa INFOGAS.C, utilizamos os seguintes códigos:
 
--include<stdio.h>
+-include stdio.h
 
--include<stdlib.h>
+-include stdlib.h
+
+os includes são as bibliotecas usadas.
 
 int main(void)
 
