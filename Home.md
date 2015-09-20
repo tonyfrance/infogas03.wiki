@@ -1,1 +1,3 @@
-Welcome to the infogas03 wiki!
+Seja Bem-Vindo à página do Infogas03
+
+:) :+1: 
